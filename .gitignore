@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.env
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# OS
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Locks
+*.lock
